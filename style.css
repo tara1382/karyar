@@ -3,3 +3,5 @@
 .daytotal td{background:#eff7f3;padding:9px 8px;color:#286f5b;font-size:11px}.formhint{font-size:12px;color:#738189;margin:-8px 0 20px}
 
 .clock span{max-width:180px;text-align:center;padding:0 10px;line-height:1.9;unicode-bidi:plaintext}
+
+.filters label{min-width:230px}.filters .datefields{grid-template-columns:1fr 1.3fr .8fr}.filters select{padding:9px 5px}
